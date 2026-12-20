@@ -1,6 +1,6 @@
 ---
 title : "(Group Project 2) 보드게임 그룹 추천 시스템 최종 정리: 모델링, 평가 설계, 인터랙티브 구현"
-date : 2026-12-21 21:00:00 +0900
+date : 2026-12-21 03:01:00 +0900
 categories : [Graduate School, (CSE6242) Data and Visual Analytics_'26 Fall]
 tags : [CSE6242, Group Project, Recommender System, Group Recommendation, Fairness, Matrix Factorization, Truncated SVD, nDCG, D3.js, Interactive Visualization]
 math : true
